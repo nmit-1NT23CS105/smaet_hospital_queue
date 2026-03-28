@@ -77,6 +77,7 @@ From `backend/` run:
 - ETA prediction uses recent consultation durations plus emergency load weighting
 - Queue updates fan out to hospital, department, and doctor websocket channels
 - Notification service stores in-app alerts and can optionally forward email/SMS when configured
+
 ## Render Deploy
 
 This repo now includes `render.yaml` plus a root `Dockerfile` so Render can deploy the full app as one web service with a managed PostgreSQL database. The Blueprint is set to Render's `free` plan for both the web service and database.
@@ -101,4 +102,3 @@ Demo credentials after Render deploy:
 - Admin: `admin@citycare.health` / `Admin@12345`
 - Doctor: `dr.arya@citycare.health` / `Doctor@123`
 - Doctor: `dr.mehta@citycare.health` / `Doctor@123`
-
